@@ -1,0 +1,535 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5fff5;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #0f9d58, #0a7a43);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+.logo-info {
+  color: #facc15;
+  font-style: italic;
+  font-family: cursive;
+}
+
+.logo-sawit {
+  color: #064e3b;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.nav-links a:hover {
+  color: #bbf7d0;
+}
+.hero {
+  background: linear-gradient(135deg, #0f9d58, #0a7a43);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+.content {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+}
+.quiz {
+  text-align: center;
+  padding: 20px;
+}
+.calculator {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #f0fdf4;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.calculator h2 {
+  text-align: center;
+}
+
+.calculator label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.calculator input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+}
+.btn-hitung {
+  display: block;
+  text-align: center;
+  background: green;
+  color: white;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-hitung:hover {
+  background: darkgreen;
+}
+.hasil {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.5s;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+#toggleHasil:checked ~ .hasil {
+  opacity: 1;
+  max-height: 300px;
+  padding: 15px;
+}
+#toggleHasil {
+  display: none;
+}
+.note {
+  font-size: 12px;
+  color: gray;
+}
+@media (max-width: 768px) {
+  .calculator {
+    margin: 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+  }
+}
+button {
+  margin: 5px;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: row; /* tetap horizontal */
+    justify-content: center;
+    flex-wrap: wrap; /* biar tidak kepotong */
+  }
+}
+.btn-ulang {
+  display: block;
+  text-align: center;
+  background: orange;
+  color: white;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-ulang:hover {
+  background: darkorange;
+}
+.btn-ulang {
+  display: block;
+  text-align: center;
+  background: orange;
+  color: white;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.btn-ulang:hover {
+  background: darkorange;
+}
+#resetForm:checked ~ .hasil {
+  opacity: 0;
+  max-height: 0;
+  padding: 0;
+}
+.card p {
+  text-align: justify; 
+  font-size: 16px;
+  color: #333;
+}
+.card h2 {
+  font-family: 'Georgia', serif;
+  color: green;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.card ul {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #333;
+  padding-left: 20px;
+}
+.card ul li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+.manfaat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+.manfaat-card {
+  background: #f0fdf4;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.manfaat-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}
+.manfaat-card:hover {
+  background: green;
+  color: white;
+  transform: translateY(-5px);
+}
+.manfaat-card:hover p {
+  color: white;
+}
+.manfaat-card {
+  text-decoration: none; /* HILANGKAN GARIS BIRU */
+  color: inherit; /* WARNA IKUT NORMAL */
+}
+.nav-links a {
+  position: relative;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #bbf7d0;
+  left: 0;
+  bottom: -3px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+.hero {
+  position: relative;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+  background: url('alam.jpg') center/cover no-repeat;
+  backdrop-filter: blur(2px);
+}
+.hero-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.2);
+  top: 0;
+  left: 0;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  animation: fadeUp 1s ease;
+}
+.hero-content h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+.hero-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+.btn-hero {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #facc15;
+  color: black;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-hero:hover {
+  background: #fde047;
+  transform: scale(1.05);
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero {
+  animation: zoomBg 15s ease-in-out infinite alternate;
+}
+@keyframes zoomBg {
+  0% {
+    background-size: 100%;
+  }
+  100% {
+    background-size: 110%;
+  }
+}
+.card {
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.manfaat-card {
+  position: relative;
+  overflow: hidden;
+}
+.manfaat-card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.1);
+  top: 0;
+  left: -100%;
+  transition: 0.5s;
+}
+.manfaat-card:hover::before {
+  left: 100%;
+}
+.btn-hero {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.btn-hero:hover {
+  transform: scale(1.08);
+}
+.contact-section {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('sawit.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 60px 20px;
+}
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.contact-box {
+  flex: 1;
+  min-width: 250px;
+}
+.contact-box h2 {
+  margin-bottom: 15px;
+}
+.contact-box input {
+  width: 80%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.contact-box button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #0f9d58;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact-box button:hover {
+  background: darkgreen;
+}
+.social {
+  text-align: center;
+  margin-top: 30px;
+}
+.social a {
+  margin: 0 10px;
+  font-size: 24px;
+  text-decoration: none;
+}
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.contact-box input {
+  width: 100%;
+  max-width: 300px;
+}
+.contact-box input {
+  display: block;
+  margin-top: 10px;
+}
+.contact-box button {
+  display: block;
+}
+.social a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 50%;
+  margin: 10px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.social a:hover {
+  background: #1b5e20;
+  transform: scale(1.1);
+}
+.manfaat-grid a {
+  text-decoration: none; /* hilangkan garis biru */
+  color: inherit; /* warna ikut normal */
+}
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  animation: fadeIn 0.3s;
+}
+.popup-img {
+  display: block;
+  margin: auto;
+  max-width: 80%;
+  border-radius: 10px;
+  animation: zoomIn 0.3s;
+}
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+}
+@keyframes zoomIn {
+  from {transform: scale(0.7);}
+  to {transform: scale(1);}
+}
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+#typing-title::after {
+  content: "|";
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+.logo {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+.logo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.6),
+    transparent
+  );
+  transform: skewX(-25deg);
+  animation: shine 4s infinite;
+}
+@keyframes shine {
+  0% {
+    left: -75%;
+  }
+  100% {
+    left: 125%;
+  }
+}
